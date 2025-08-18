@@ -7,7 +7,7 @@ import { BiAccessibility } from "react-icons/bi";
 function Skills() {
     return (
         <div id="skills" className="container py-5">
-            <div className="mb-5">
+            <div className="my-5">
                 <h2 className="display-4 fw-bold">Tech Stack</h2>
                 <p className="fs-5 text-muted">Technologies and tools I work with</p>
                 <div className="bg-success mb-5" style={{height: "4px", width: "80px"}}></div>
